@@ -5,6 +5,28 @@
 
 ---
 
+<div align="center">
+
+<img src="images1/Res.PNG" alt="Example enthalpy–composition stage construction." width="680">
+
+<sub>Example enthalpy–composition stage construction.</sub>
+
+</div>
+
+## Project at a glance
+
+| | |
+| --- | --- |
+| **Problem** | How can energy effects be incorporated into a graphical binary-distillation design? |
+| **Method** | Use equilibrium and enthalpy data to construct operating lines and stage steps on an enthalpy–composition diagram. |
+| **Result and scope** | MATLAB examples and graphical outputs are provided; input units, data and assumptions require review. |
+
+**Contents:** [How it works](#how-it-works) · [Run](#run) · [Limitations](#limitations)
+
+**Related projects:** [McCabe–Thiele distillation exercises](https://github.com/AmirHajibeygi/McCabe-Thiele-Unit-Operations)
+
+---
+
 A MATLAB exercise implementing a graphical enthalpy–composition approach for binary distillation. The scripts use phase-equilibrium and enthalpy information to construct operating lines and stage steps on an H–x–y diagram.
 
 ## How it works
