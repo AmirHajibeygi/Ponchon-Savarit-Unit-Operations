@@ -1,5 +1,10 @@
 # Ponchon–Savarit Distillation Design
 
+**SEPARATION PROCESSES · DISTILLATION**  
+[Research portfolio](https://github.com/AmirHajibeygi) · [All projects](https://github.com/AmirHajibeygi?tab=repositories)
+
+---
+
 A MATLAB exercise implementing a graphical enthalpy–composition approach for binary distillation. The scripts use phase-equilibrium and enthalpy information to construct operating lines and stage steps on an H–x–y diagram.
 
 ## How it works
